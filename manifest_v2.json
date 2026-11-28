@@ -1,0 +1,112 @@
+{
+  "item": {
+    "id": "com.h.rsck",
+    "restype": "quick_app",
+    "name": "人生重开",
+    "description": "人生重开模拟器\n《人生重开模拟器》手环版是一款专为智能手环打造的文字模拟游戏。从出生到终老，每一次选择都将改变你的命运轨迹。你可以分配天赋、选择属性，体验截然不同的人生之旅 \n- **146种天赋** — 从天才到普通人，每一局都是全新体验\n- **1717个事件** — 丰富的人生剧情，涵盖学业、事业、家庭、奇遇等方方面面\n- **162项成就** — 解锁隐藏成就，挑战极限人生\n- **天赋继承系统** — 每局结束可继承一个天赋到下一局，逐步解锁更强组合\n- **自动/快进模式** — 支持手动逐年、自动播放、直达结算三种模式\n- **手环原生适配** — 精心适配小屏幕，轻触即可游玩\n \n## 购买与激活\n  **购买激活码：** \n  👉 [ https://ifdian.net/a/velabyh ]\n\n  购买后获取激活码，在游戏内输入即可永久解整版。\n \n**自愿赞助（爱发电）：**\n \n如果你喜欢这款游戏，欢迎通过爱发电平台自愿赞助支持开发者继续更新和优化 \n \n赞助完全自愿，不影响游戏功能。感谢每一位支持者！\n \n## 关于闪退与重启\n \n> ⚠️ **重要提示**\n \n由于智能手环硬件内存极为有限（通常仅 96-128KB JS 堆内存），在以下场景中**可能出现闪退或自动重启，这属于正常现象**：\n \n- **分配属性后进入人生页面时** — 页面切换瞬间内存峰值较高\n- **长时间游玩（80岁+）时** — 事件数据累积可能触发内存上限\n- **快速连续操作时** — 频繁切换页面可能导致内存来不及回收\n \n**遇到闪退/重启怎么办？**\n \n1. 游戏内置了**自动存档**功能，闪退后重新打开游戏，首页会提示是否继续上次进度\n2. 点击「继续」即可从上次中断处恢复，**不会丢失游戏进度**\n3. 如果反复闪退，建议返回首页重新开始一局\n \n这是手环硬件限制导致的，并非游戏 Bug。我们已经做了大量内存优化来尽可能降低闪退概率，后续版本也会持续改进。\n \n---\n \n## 获取游戏\n \n👉 激活：https://an.001155.top/item/12\n \n支持开发者，解锁完整人生体验！\n修复日志:\n1.修复激活码问题\n2.更新运算逻辑加快事件计算速度\n3.更新ui，增加更多适配\n4.优化天赋判定\n5.优化事件判定\n6.修复已知bug，提升稳定性",
+    "preview": [
+      "media/红米Watch_01_主页_无壳.png",
+      "media/红米Watch_02_选择天赋_无壳.png",
+      "media/小米手环10_01_主页_无壳.png",
+      "media/小米手环10_02_选择天赋_无壳.png",
+      "media/小米手环10_03_天赋已选_带壳.png",
+      "media/小米手环10_03_天赋已选_无壳.png",
+      "media/小米手环Pro_01_主页_无壳.png",
+      "media/小米手环Pro_02_选择天赋_无壳.png",
+      "media/小米手环Pro_03_天赋已选_无壳.png",
+      "media/小米手环Pro_04_属性分配_无壳.png"
+    ],
+    "icon": "media/about_icon.png",
+    "cover": "media/人生重开模拟器头图.png",
+    "author": [
+      {
+        "name": "2848944925",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmrw6": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmrw5xring": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmb10": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmb10nfc": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmb10p": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmb11": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmb11nfc": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmb9": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmb9p": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmws3": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmws4xring": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmws441": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmws4": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmws541": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    },
+    "xmws5": {
+      "version": "1.3.6",
+      "file_name": "downloads/com.h.rsck.release.1.3.6.rpk",
+      "versionCode": 87
+    }
+  },
+  "ext": {}
+}
